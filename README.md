@@ -1,6 +1,6 @@
 # Closure Mapping
 
-> **Private repository · work in progress.** Please do not share or redistribute.
+> **Work in progress.**
 
 **Closure Mapping** is a printable 60-minute foresight and deliberation workshop. Four tables act as four worlds: each table works through the same situation under a different combination of two factors. Each table maps ten short fact cards onto a crossing-X **closure mat**, with four quadrants (A–D), bridges between them and diagonal corridors to a centre diamond. The vertical axis runs from **DISTAL** (Outward, at a distance) to **DEEP** (Nested, active layers); the horizontal axis runs from **PAST** (Before now) to **FUTURE** (Ahead). Cards that sit between boxes go on a bridge, and cards that pull three or more ways go in the centre. There is no vote.
 

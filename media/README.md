@@ -1,6 +1,6 @@
 # Closure Mapping — Template Demo Video
 
-> **Private repository · work in progress.**
+> **Work in progress.**
 
 A narrated walkthrough of the **Closure Mapping** workshop template, developed as part of the Artistic Research PhD project Forward Remembrance: Exploring Latent Utopias, conducted by Ayodele Arigbabu at the Trondheim Academy of Fine Art at NTNU. It introduces the workshop and its conceptual basis in Hilary Lawson's account of closure, walks through the blank template and all four quadrants (A–D), shows how a session designer fills in the template by hand and sketches a planned applet that would generate the PDFs and how-to guides, shows who is in the room, follows the Geopolitics 2027 foresight case study through mapping, the Read-Back and the Shared Matrix, and closes on how the fixed-core template system works.
 
