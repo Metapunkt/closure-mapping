@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build scratch and QC renders
+scratch/
+template/scratch/
+template/qc/
+qc/
+
+# Large mockup bundles (keep previews only)
+design_refresh_mockups.pdf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~

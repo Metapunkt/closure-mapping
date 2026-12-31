@@ -1,0 +1,447 @@
+1
+00:00:20,433 --> 00:00:21,837
+People sit in groups,
+
+2
+00:00:22,119 --> 00:00:23,758
+one group at each table.
+
+3
+00:00:24,608 --> 00:00:26,897
+Every table plays out its own version…
+
+4
+00:00:26,897 --> 00:00:28,069
+…of the same world.
+
+5
+00:00:28,919 --> 00:00:32,115
+At the end, the room compares the results.
+
+6
+00:00:33,216 --> 00:00:35,848
+The workshop asks who gets shut out of a decision,
+
+7
+00:00:36,269 --> 00:00:37,845
+and what it would take to open it up.
+
+8
+00:00:38,945 --> 00:00:41,879
+It then helps the room agree on three statements,
+
+9
+00:00:42,400 --> 00:00:44,236
+drawn from what the mapping shows.
+
+10
+00:00:46,036 --> 00:00:48,462
+Following the philosopher Hilary Lawson,
+
+11
+00:00:48,880 --> 00:00:50,168
+the world is open.
+
+12
+00:00:51,019 --> 00:00:52,901
+We make sense of it through closures,
+
+13
+00:00:53,322 --> 00:00:56,282
+holding it as words, categories and plans,
+
+14
+00:00:56,892 --> 00:00:58,397
+usually without noticing.
+
+15
+00:00:59,497 --> 00:01:02,208
+Closure mapping tries to map latent reality,
+
+16
+00:01:02,848 --> 00:01:04,708
+the vast field of what could be,
+
+17
+00:01:05,022 --> 00:01:06,932
+which is too vast to grasp whole.
+
+18
+00:01:08,032 --> 00:01:10,098
+So it uses closure deliberately,
+
+19
+00:01:10,098 --> 00:01:11,282
+as a conscious system,
+
+20
+00:01:11,801 --> 00:01:13,795
+to find a workable way of mapping…
+
+21
+00:01:13,795 --> 00:01:15,307
+…some of those possibilities.
+
+22
+00:01:17,107 --> 00:01:19,104
+Here is the blank template.
+
+23
+00:01:19,954 --> 00:01:22,719
+The mat is split into four equal quadrants,
+
+24
+00:01:22,957 --> 00:01:24,073
+labelled A to D.
+
+25
+00:01:25,173 --> 00:01:27,318
+Between neighbouring quadrants there are bridges,
+
+26
+00:01:27,555 --> 00:01:30,182
+and two diagonal paths cross the middle.
+
+27
+00:01:31,033 --> 00:01:33,349
+If the table agrees that a card belongs…
+
+28
+00:01:33,349 --> 00:01:34,517
+…in two quadrants,
+
+29
+00:01:34,674 --> 00:01:36,260
+it goes on the bridge between them.
+
+30
+00:01:37,110 --> 00:01:39,899
+If a card belongs in three or more quadrants,
+
+31
+00:01:40,401 --> 00:01:41,840
+it goes in the centre diamond,
+
+32
+00:01:42,090 --> 00:01:43,916
+and stays there without a vote.
+
+33
+00:01:45,316 --> 00:01:48,499
+From top to bottom, the mat runs from Distal,
+
+34
+00:01:48,632 --> 00:01:50,592
+meaning outward and at a distance,
+
+35
+00:01:50,882 --> 00:01:53,723
+to Deep, meaning the nested layers underneath.
+
+36
+00:01:54,573 --> 00:01:58,085
+From left to right, it runs from past to future.
+
+37
+00:01:59,485 --> 00:02:02,486
+Quadrant A, Distal Past, is what we received.
+
+38
+00:02:03,337 --> 00:02:05,837
+These are past events, rules and history…
+
+39
+00:02:05,837 --> 00:02:07,224
+…that still shape today.
+
+40
+00:02:08,324 --> 00:02:11,540
+Quadrant B, Distal Future, is what is projected.
+
+41
+00:02:12,390 --> 00:02:14,285
+These are plans, pressures,
+
+42
+00:02:14,285 --> 00:02:16,435
+and possible futures on the horizon.
+
+43
+00:02:17,535 --> 00:02:21,338
+Quadrant C, Deep Past, is what still operates.
+
+44
+00:02:22,188 --> 00:02:25,556
+These are habits, memory, unspoken norms…
+
+45
+00:02:25,556 --> 00:02:28,103
+…and power relations beneath the surface.
+
+46
+00:02:29,203 --> 00:02:31,453
+And Quadrant D, Deep Future,
+
+47
+00:02:31,453 --> 00:02:32,790
+is what is taking shape.
+
+48
+00:02:33,640 --> 00:02:36,245
+These are quiet shifts, latent strengths,
+
+49
+00:02:36,245 --> 00:02:38,214
+and new ways of working together.
+
+50
+00:02:39,614 --> 00:02:42,535
+Each card is forty-two by thirty millimetres,
+
+51
+00:02:42,719 --> 00:02:44,662
+and fits any space on the mat.
+
+52
+00:02:45,512 --> 00:02:48,894
+Each world has its own colour, shape and pattern,
+
+53
+00:02:49,347 --> 00:02:52,116
+so the worlds stay distinct even in greyscale.
+
+54
+00:02:56,377 --> 00:02:58,467
+Closure Mapping comes with a template.
+
+55
+00:02:59,316 --> 00:03:01,763
+A session designer can fill it in by hand,
+
+56
+00:03:02,296 --> 00:03:03,767
+with their own scenario.
+
+57
+00:03:04,867 --> 00:03:06,091
+They describe the world,
+
+58
+00:03:06,485 --> 00:03:08,770
+and the version of it played at each table.
+
+59
+00:03:09,620 --> 00:03:11,225
+They choose the two axes,
+
+60
+00:03:11,475 --> 00:03:13,331
+and write the prompts and the cards.
+
+61
+00:03:14,181 --> 00:03:16,813
+From this, they produce all the material…
+
+62
+00:03:16,813 --> 00:03:17,914
+…the session needs.
+
+63
+00:03:19,314 --> 00:03:21,327
+But every table needs its own pack,
+
+64
+00:03:21,577 --> 00:03:23,182
+so there is a lot to prepare.
+
+65
+00:03:24,283 --> 00:03:27,357
+To make this easier, a simple applet is planned.
+
+66
+00:03:28,206 --> 00:03:30,272
+The designer would enter their scenario…
+
+67
+00:03:30,272 --> 00:03:31,710
+…into a set of fields.
+
+68
+00:03:32,621 --> 00:03:34,142
+The applet would then generate…
+
+69
+00:03:34,142 --> 00:03:35,603
+…all the required PDFs,
+
+70
+00:03:36,050 --> 00:03:37,405
+along with how-to guides…
+
+71
+00:03:37,405 --> 00:03:38,497
+…for running the session.
+
+72
+00:03:40,296 --> 00:03:42,732
+One main facilitator leads the room.
+
+73
+00:03:43,582 --> 00:03:46,476
+Each table has its own table facilitator.
+
+74
+00:03:47,386 --> 00:03:49,056
+The participants sit in groups,
+
+75
+00:03:49,200 --> 00:03:50,980
+with one group at each table.
+
+76
+00:03:55,180 --> 00:03:57,351
+The case study is a foresight session…
+
+77
+00:03:57,351 --> 00:03:59,902
+…about geopolitics in 2027.
+
+78
+00:04:01,003 --> 00:04:02,776
+It uses two axes.
+
+79
+00:04:03,685 --> 00:04:06,135
+One runs from disruption to relief.
+
+80
+00:04:06,985 --> 00:04:09,196
+The other runs from great-power deals…
+
+81
+00:04:09,196 --> 00:04:10,780
+…to wider coalitions.
+
+82
+00:04:11,880 --> 00:04:14,275
+It was built and run as a simulation,
+
+83
+00:04:14,275 --> 00:04:15,818
+with no human input.
+
+84
+00:04:17,218 --> 00:04:18,915
+Each deck has ten cards,
+
+85
+00:04:19,152 --> 00:04:22,988
+and each card states one plain, observable fact.
+
+86
+00:04:23,898 --> 00:04:25,427
+Players read the cards aloud,
+
+87
+00:04:25,848 --> 00:04:27,154
+and place them on the mat.
+
+88
+00:04:28,254 --> 00:04:30,265
+Anyone may argue to move a card.
+
+89
+00:04:31,175 --> 00:04:33,287
+If the table agrees that a card belongs…
+
+90
+00:04:33,287 --> 00:04:34,458
+…in two quadrants,
+
+91
+00:04:34,945 --> 00:04:36,751
+it moves to the bridge between them.
+
+92
+00:04:37,851 --> 00:04:40,601
+A card that belongs in three or more quadrants…
+
+93
+00:04:40,601 --> 00:04:42,217
+…stays in the centre diamond.
+
+94
+00:04:43,067 --> 00:04:46,710
+Real-life memories go on anonymous orange notes.
+
+95
+00:04:48,510 --> 00:04:51,222
+Each table then reads its map back to the room,
+
+96
+00:04:51,620 --> 00:04:52,814
+using three prompts.
+
+97
+00:04:53,974 --> 00:04:56,965
+The table facilitators copy each table's row…
+
+98
+00:04:57,105 --> 00:04:58,518
+…onto the Shared Matrix.
+
+99
+00:04:59,679 --> 00:05:01,391
+The room compares the different versions…
+
+100
+00:05:01,391 --> 00:05:01,957
+…of the world,
+
+101
+00:05:02,339 --> 00:05:04,663
+and agrees on up to three statements.
+
+102
+00:05:06,523 --> 00:05:07,861
+The simulated room ended…
+
+103
+00:05:07,861 --> 00:05:09,853
+…with the three sentences shown here.
+
+104
+00:05:10,763 --> 00:05:13,292
+This is a simulation, not a forecast.
+
+105
+00:05:15,151 --> 00:05:16,935
+A fixed core sets the layout,
+
+106
+00:05:17,149 --> 00:05:18,764
+the timing and the checks.
+
+107
+00:05:19,674 --> 00:05:21,485
+A scenario supplies the story,
+
+108
+00:05:21,906 --> 00:05:23,599
+the cards and the axes.
+
+109
+00:05:24,699 --> 00:05:27,270
+The same structure can be used for policy,
+
+110
+00:05:27,527 --> 00:05:30,103
+climate, cities and organisations.
+
+111
+00:05:31,203 --> 00:05:33,249
+The next step is live sessions,…
+
+112
+00:05:33,448 --> 00:05:34,577
+…with real people.

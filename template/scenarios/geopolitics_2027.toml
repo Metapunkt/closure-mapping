@@ -1,0 +1,392 @@
+# Closure Mapping Scenario: The World in 2027 (Global Geopolitics)
+# Output mode: prognose | Presentation mode: direct
+# Content sourced exclusively from sketches/template_test_geopolitics_2027.md (29 Dec 2026).
+
+[meta]
+id = "geopolitics_2027"
+title = "Closure Mapping: The World in 2027"
+kicker_title = "CLOSURE MAPPING: THE WORLD IN 2027"
+version = "Version 1.0"
+short_version = "v1.0"
+output = "prognose"
+presentation = "direct"
+horizon = "December 2027"
+horizon_short = "2027"
+
+[objective]
+opening_beat1 = "This session is about **world politics in 2027**: **what is most likely to shape it**, and **what we should prepare for**."
+opening_beat2 = "Each table has one of **four possible versions of June 2027**. Cards marked **Scenario** are imagined. There are **no right answers**. Read the Situation Brief aloud first."
+participant_opener = "Today: what is most likely to shape world politics through the end of 2027, and what should we prepare for? Each table works in one possible version of 2027. There are no right answers and no theory is needed. Cards marked Scenario describe things imagined for this version. Unmarked cards describe things that have happened or are already scheduled."
+notes_what_for = "This session uses Closure Mapping to examine world politics in 2027 across four possible versions of June 2027. The session ends with a prognosis of up to three sentences, each paired with a recommended action, and the filled matrix as the record."
+prompt2_cue = "Hold the completed map up against the session’s objective without steering. Ask what this map is telling the table is most likely to shift, or stay stuck, by December 2027."
+
+[axes]
+axis1_pole1 = "Disruption"
+axis1_pole1_gloss = "conflicts and route attacks intensify"
+axis1_pole2 = "Relief"
+axis1_pole2_gloss = "interim deals ease pressure"
+axis1_compare_effect = "what rising disruption vs partial relief changes"
+
+axis2_pole1 = "Great-power deals"
+axis2_pole1_gloss = "major powers settle terms alone"
+axis2_pole2 = "Wider coalitions"
+axis2_pole2_gloss = "broader groups negotiate together"
+axis2_compare_effect = "what great-power deals vs wider coalitions change"
+
+worlds_heading = "Four worlds for June 2027"
+worlds_intro = "Every table starts from the same world at the end of December 2026 and works in June 2027, before the 10 July US–China trade truce deadline. Two main things change: pressure on conflicts and routes, and who shapes the response. The US–China trade truce also differs; see card 6."
+worlds_outro = "The worlds are alternatives, so keep each table inside its own version of June 2027. In the whole room, compare Disruption with Relief to see what pressure on conflicts and routes changes, and Great-power deals with Wider coalitions to see what who shapes the response changes. Note each world’s card 6 when comparing."
+
+[per_world_card]
+enabled = true
+card_number = 6
+row_kicker = "Card 6 · trade truce:"
+matrix_note = "**The US–China trade truce also differs; check card 6 on each row.**"
+comparison_note = "Check each world’s US–China trade truce (card 6, printed on its row) and each table’s prognosis."
+
+[quadrants]
+D = "Quiet shifts, tendencies, or possibilities already forming within."
+
+[brief]
+context = "It is June 2027. The world entered the year with the wars in Ukraine and around Iran unresolved. Attacks on ships and energy sites in the Gulf, the Red Sea and around the Black Sea pushed up fuel and food costs in 2026. The United States and China have managed their rivalry through short trade truces, while governments argue over chips, minerals and Taiwan. The UN Security Council has struggled to agree, and aid budgets have fallen. A very strong El Niño has added to the strain on harvests."
+
+[[brief.who]]
+name = "The major powers:"
+description = "The United States, China and Russia. Their leaders met together for the first time in November 2026."
+
+[[brief.who]]
+name = "Middle powers:"
+description = "Governments such as those in Europe, the Gulf, India, Brazil, Japan and Canada. Many have been signing trade and security agreements with one another."
+
+[[brief.who]]
+name = "Countries at war:"
+description = "Including Ukraine, Iran, Israel, Sudan and Yemen, and the armed groups fighting in or around them."
+
+[[brief.who]]
+name = "People living with the costs:"
+description = "Civilians in war zones, households in countries that import fuel and food, and the crews who sail the ships."
+
+[worlds.1]
+axis1 = "Disruption"
+axis2 = "Great-power deals"
+place = "After the May summit"
+now = "Fighting and attacks on shipping have grown since January, and fuel is scarce and costly. In May the leaders of the United States, China and Russia met alone and announced terms meant to contain several conflicts."
+question = "After the May summit: what is most likely to happen by December?"
+listen_for = "CLOSED SUMMIT and LATER BRIEFING: who can ignore the terms? AID BUDGETS beside ROUTE ATTACKS."
+card6_matrix_summary = "New tariffs listed for 10 July"
+
+[worlds.2]
+axis1 = "Disruption"
+axis2 = "Wider coalitions"
+place = "June coalition meeting"
+now = "Fighting and attacks on shipping have grown since January, and fuel is scarce and costly. Middle powers have spent the spring coordinating fuel supplies and protection for shipping among themselves."
+question = "At the June coalition meeting: what is most likely to happen by December?"
+listen_for = "COALITION TALKS: what can it do without the major powers? WAITING LIST."
+card6_matrix_summary = "Others offer to mediate"
+
+[worlds.3]
+axis1 = "Relief"
+axis2 = "Great-power deals"
+place = "After the May summit"
+now = "Interim ceasefires agreed in April have eased fighting in Ukraine and the Gulf, and more ships are sailing. In May the leaders of the United States, China and Russia met alone and set the terms for reopening trade routes."
+question = "After the May summit: what is most likely to happen by December?"
+listen_for = "INTERIM TRUCES: what has been paused and what has been settled? SUMMIT TERMS."
+card6_matrix_summary = "Extended a year by the two leaders"
+
+[worlds.4]
+axis1 = "Relief"
+axis2 = "Wider coalitions"
+place = "June coalition meeting"
+now = "Interim ceasefires agreed in April have eased fighting in Ukraine and the Gulf, and more ships are sailing. A broad group of governments has spent the spring monitoring the ceasefires and rebuilding energy stocks."
+question = "At the June coalition meeting: what is most likely to happen by December?"
+listen_for = "COALITION TALKS: does it last once the pressure eases? WAITING LIST."
+card6_matrix_summary = "Joint review with partners"
+
+[cards]
+notes_shared_heading = "Six cards (real events):"
+notes_changed_lines = [
+    "**Card 6, US–China trade truce (Scenario):** TARIFF LISTS (World 1); MEDIATION OFFER (World 2); LEADERS’ CALL (World 3); JOINT REVIEW (World 4).",
+    "**Card 8 (Scenario):** ROUTE ATTACKS in Disruption (Worlds 1 & 2); INTERIM TRUCES in Relief (Worlds 3 & 4).",
+    "**Cards 9 and 10, Great-power deals (Scenario):** CLOSED SUMMIT (World 1) or SUMMIT TERMS (World 3), and LATER BRIEFING (Worlds 1 & 3).",
+    "**Cards 9 and 10, Wider coalitions (Scenario):** COALITION TALKS and WAITING LIST (Worlds 2 & 4).",
+]
+notes_watch_bullets = [
+    "Cards 1–5 and 7 describe real events up to December 2026; cards 6 and 8–10 are marked SCENARIO and are imagined for June 2027.",
+    "AID BUDGETS and COUNCIL VETO are in every deck. Even in Relief worlds, long-running crises and low-income importers can remain under strain.",
+    "In Wider coalitions worlds, watch whether COALITION TALKS can act without the major powers and who is still on the WAITING LIST.",
+]
+
+[[cards.shared]]
+number = 1
+label = "COUNCIL VETO"
+text = "Decade after decade since 1945, permanent members of the UN Security Council have used a single vote to block resolutions."
+when = "Decade after decade since 1945"
+who = "permanent members of the UN Security Council"
+what = "have used a single vote to block resolutions"
+context_slot = "at the UN Security Council"
+is_scenario = false
+
+[[cards.shared]]
+number = 2
+label = "GULF WAR"
+text = "On 28 February 2026, the United States and Israel launched an air campaign against Iran."
+when = "On 28 February 2026"
+who = "the United States and Israel"
+what = "launched an air campaign"
+context_slot = "against Iran"
+is_scenario = false
+
+[[cards.shared]]
+number = 3
+label = "AID BUDGETS"
+text = "During 2025, donor governments cut their aid spending by 23 per cent."
+when = "During 2025"
+who = "donor governments"
+what = "cut their aid spending by 23 per cent"
+context_slot = "across international aid budgets"
+is_scenario = false
+
+[[cards.shared]]
+number = 4
+label = "THREE LEADERS"
+text = "On 19 November 2026, the presidents of the United States, China and Russia held their first three-way meeting in Shenzhen."
+when = "On 19 November 2026"
+who = "the presidents of the United States, China and Russia"
+what = "held their first three-way meeting"
+context_slot = "in Shenzhen"
+is_scenario = false
+
+[[cards.shared]]
+number = 5
+label = "TRADE PACT"
+text = "On 16 December 2026, the European Union and India signed a free trade agreement in Brussels."
+when = "On 16 December 2026"
+who = "the European Union and India"
+what = "signed a free trade agreement"
+context_slot = "in Brussels"
+is_scenario = false
+
+[[cards.shared]]
+number = 7
+label = "NEW CONGRESS"
+text = "In November 2026, US voters elected Democratic majorities to both houses of Congress for the term starting in January 2027."
+when = "In November 2026"
+who = "US voters"
+what = "elected Democratic majorities to both houses of Congress"
+context_slot = "for the term starting in January 2027"
+is_scenario = false
+
+# World 1 per-world cards (Scenario)
+[[cards.per_world.1]]
+number = 6
+label = "TARIFF LISTS"
+text = "In May 2027, Washington and Beijing each published tariffs and export limits due to start on 10 July."
+when = "In May 2027"
+who = "Washington and Beijing"
+what = "each published tariffs and export limits"
+context_slot = "due to start on 10 July"
+is_scenario = true
+
+[[cards.per_world.1]]
+number = 8
+label = "ROUTE ATTACKS"
+text = "Every week this spring, attacks have hit tankers or energy sites around the Strait of Hormuz, the Red Sea and the Black Sea."
+when = "Every week this spring"
+who = "attacks"
+what = "have hit tankers or energy sites"
+context_slot = "around the Strait of Hormuz, the Red Sea and the Black Sea"
+is_scenario = true
+
+[[cards.per_world.1]]
+number = 9
+label = "CLOSED SUMMIT"
+text = "In May 2027, the three leaders met without other governments and announced terms for containing several conflicts."
+when = "In May 2027"
+who = "the three leaders"
+what = "met without other governments and announced terms"
+context_slot = "for containing several conflicts"
+is_scenario = true
+
+[[cards.per_world.1]]
+number = 10
+label = "LATER BRIEFING"
+text = "One week after the May summit, envoys from the three capitals briefed governments in Europe, the Gulf and Africa."
+when = "One week after the May summit"
+who = "envoys from the three capitals"
+what = "briefed governments"
+context_slot = "in Europe, the Gulf and Africa"
+is_scenario = true
+
+# World 2 per-world cards (Scenario)
+[[cards.per_world.2]]
+number = 6
+label = "MEDIATION OFFER"
+text = "In May 2027, European and Asian governments offered to host talks on the US–China truce before 10 July."
+when = "In May 2027"
+who = "European and Asian governments"
+what = "offered to host talks"
+context_slot = "on the US–China truce before 10 July"
+is_scenario = true
+
+[[cards.per_world.2]]
+number = 8
+label = "ROUTE ATTACKS"
+text = "Every week this spring, attacks have hit tankers or energy sites around the Strait of Hormuz, the Red Sea and the Black Sea."
+when = "Every week this spring"
+who = "attacks"
+what = "have hit tankers or energy sites"
+context_slot = "around the Strait of Hormuz, the Red Sea and the Black Sea"
+is_scenario = true
+
+[[cards.per_world.2]]
+number = 9
+label = "COALITION TALKS"
+text = "Every month this spring, middle-power governments have met to coordinate fuel supplies and protection for shipping."
+when = "Every month this spring"
+who = "middle-power governments"
+what = "have met to coordinate fuel supplies and protection for shipping"
+context_slot = "across disrupted routes"
+is_scenario = true
+
+[[cards.per_world.2]]
+number = 10
+label = "WAITING LIST"
+text = "This June, several low-income countries that import fuel are waiting for an answer to their requests to join the meetings."
+when = "This June"
+who = "several low-income countries that import fuel"
+what = "are waiting for an answer to their requests"
+context_slot = "to join the meetings"
+is_scenario = true
+
+# World 3 per-world cards (Scenario)
+[[cards.per_world.3]]
+number = 6
+label = "LEADERS’ CALL"
+text = "In May 2027, the US and Chinese presidents extended their trade truce by one year in a private call."
+when = "In May 2027"
+who = "the US and Chinese presidents"
+what = "extended their trade truce by one year"
+context_slot = "in a private call"
+is_scenario = true
+
+[[cards.per_world.3]]
+number = 8
+label = "INTERIM TRUCES"
+text = "In April 2027, the parties fighting in Ukraine and the Gulf began interim ceasefires on land and at sea."
+when = "In April 2027"
+who = "the parties fighting in Ukraine and the Gulf"
+what = "began interim ceasefires"
+context_slot = "on land and at sea"
+is_scenario = true
+
+[[cards.per_world.3]]
+number = 9
+label = "SUMMIT TERMS"
+text = "In May 2027, the three leaders met without other governments and set the terms for reopening trade routes."
+when = "In May 2027"
+who = "the three leaders"
+what = "met without other governments and set the terms"
+context_slot = "for reopening trade routes"
+is_scenario = true
+
+[[cards.per_world.3]]
+number = 10
+label = "LATER BRIEFING"
+text = "One week after the May summit, envoys from the three capitals briefed governments in Europe, the Gulf and Africa."
+when = "One week after the May summit"
+who = "envoys from the three capitals"
+what = "briefed governments"
+context_slot = "in Europe, the Gulf and Africa"
+is_scenario = true
+
+# World 4 per-world cards (Scenario)
+[[cards.per_world.4]]
+number = 6
+label = "JOINT REVIEW"
+text = "In May 2027, the US, China and twelve trading partners opened a joint review of the truce ahead of 10 July."
+when = "In May 2027"
+who = "the US, China and twelve trading partners"
+what = "opened a joint review of the truce"
+context_slot = "ahead of 10 July"
+is_scenario = true
+
+[[cards.per_world.4]]
+number = 8
+label = "INTERIM TRUCES"
+text = "In April 2027, the parties fighting in Ukraine and the Gulf began interim ceasefires on land and at sea."
+when = "In April 2027"
+who = "the parties fighting in Ukraine and the Gulf"
+what = "began interim ceasefires"
+context_slot = "on land and at sea"
+is_scenario = true
+
+[[cards.per_world.4]]
+number = 9
+label = "COALITION TALKS"
+text = "Every month this spring, a broad group of governments has met to monitor the ceasefires and rebuild energy stocks."
+when = "Every month this spring"
+who = "a broad group of governments"
+what = "has met to monitor the ceasefires and rebuild energy stocks"
+context_slot = "during the interim ceasefires"
+is_scenario = true
+
+[[cards.per_world.4]]
+number = 10
+label = "WAITING LIST"
+text = "This June, several low-income countries that import fuel are waiting for an answer to their requests to join the meetings."
+when = "This June"
+who = "several low-income countries that import fuel"
+what = "are waiting for an answer to their requests"
+context_slot = "to join the meetings"
+is_scenario = true
+
+[prompt3]
+heading = "Handling the next shock"
+gloss = "are governments here preparing for the next shock before it arrives, or only reacting afterwards?"
+options = [
+    "Not happening yet",
+    "Only reacting afterwards",
+    "Starting before decisions are made",
+]
+
+[questions]
+q1 = "Who is left out of this decision who should be there, and what do they know?"
+room_check_prompt = "Is there a part of the world or a point of view missing from this room that we should note?"
+room_check_label = "The people most affected are"
+closing_questions_title = "Three closing questions."
+closing_questions = "What would be the first sign that we are wrong? Whose view is missing from this prognosis? What should we look at again in three months?"
+close_check_label = "Only the obvious?"
+close_check_text = "If every kept sentence could have been written before today, name one thing the maps added."
+overrun_cut1 = "Read the three closing questions from the matrix (no talk)"
+overrun_cut2 = "Skip the only-the-obvious check (keep the carry-forward and say-back)"
+back_to_reality_line = "**Back to today:** ask which row looks closest to where things stand now."
+
+[reveal]
+band_title = "0:40–0:42 · Back to today"
+slot_label = "Back to today."
+read_aloud_cue = "Read aloud at 0:40."
+lines = [
+    "You have spent the last half hour in four possible versions of June 2027. Now we come back to the end of December 2026.",
+    "None of the four worlds is the real one. Each pushes one or two things further than they have gone.",
+    "Today the wars in Ukraine and around Iran are unresolved, and ships are still being attacked near the Strait of Hormuz.",
+    "The US–China trade truce runs until 10 July. A new US Congress sits from 3 January. The UN begins the year with a caretaker Secretary-General.",
+    "As we compare the four rows, ask what holds in every world, and what depends on which way things go.",
+]
+qa_heading = "If questions about the scenario assumptions come up · do not read aloud unless asked"
+qa_bullets = [
+    "**Assumptions, not predictions.** The cards marked SCENARIO are hypothetical assumptions written for June 2027 so the four worlds can be compared.",
+    "**Return to the matrix.** Say: “Let’s use the matrix; we can discuss the details afterwards.” Detailed factual disputes can be picked up after the session.",
+]
+
+[rescue]
+extra_prompts = [
+    { label = "Boxes C and D quiet:", prompt = "“What habits, memory, or quiet shifts are already operating beneath the surface?”" },
+    { label = "Facts disputed:", prompt = "“Note the disagreement on the card. For now, work from the brief.”" },
+]
+
+[validation]
+forbidden_in_table_materials = []
+forbidden_everywhere = []
+
+[layout]
+story_compact = true

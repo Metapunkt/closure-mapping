@@ -1,0 +1,235 @@
+# Closure Mapping — Blank Template Scenario (neutral fill)
+# Output mode: recommend | Presentation mode: direct
+# Every bracketed phrase is a slot for the session designer to replace.
+# Build: python3 build.py scenarios/blank_template.toml --out-dir ../downloads/template
+
+[meta]
+id = "blank_template"
+title = "Closure Mapping: Blank Template"
+kicker_title = "CLOSURE MAPPING: BLANK TEMPLATE"
+version = "Version 6.1"
+short_version = "v6.1"
+output = "recommend"
+presentation = "direct"
+
+[objective]
+opening_beat1 = "This session is about **[your topic]**: **[first aim]** and **[second aim]**."
+opening_beat2 = "We use **one shared story**, and each table has one of **four worlds**. There are **no right answers**. Read the Situation Brief aloud first."
+participant_opener = "Today: [your topic], which means [one plain sentence on what it is about]. Two things help: [first aim] and [second aim]. No right answers, no theory needed."
+notes_what_for = "This session examines [your topic] across four worlds. The session ends with up to three recommendations, each put into real-world words, and the filled matrix as the record."
+prompt2_cue = "Hold the completed map up against the session’s objective without steering. Ask what this map is telling the table would need to shift — or be overcome — for [the aim of the session] to hold."
+
+[axes]
+axis1_pole1 = "[Axis 1, pole A]"
+axis1_pole1_gloss = "[short gloss]"
+axis1_pole2 = "[Axis 1, pole B]"
+axis1_pole2_gloss = "[short gloss]"
+axis1_compare_effect = "what [pole A] vs [pole B] changes"
+
+axis2_pole1 = "[Axis 2, pole A]"
+axis2_pole1_gloss = "[short gloss]"
+axis2_pole2 = "[Axis 2, pole B]"
+axis2_pole2_gloss = "[short gloss]"
+axis2_compare_effect = "what [pole A] vs [pole B] changes"
+
+worlds_heading = "One story, four worlds"
+worlds_intro = "Every table starts from the same context and the same moment. Two main things change: [axis 1] and [axis 2]."
+worlds_outro = "The worlds are alternatives, so never move anything from one world to another. In the whole room, compare [axis 1 poles] to see what [axis 1] changes, and [axis 2 poles] to see what [axis 2] changes."
+
+[per_world_card]
+enabled = false
+card_number = 6
+row_kicker = "Card 6:"
+matrix_note = ""
+comparison_note = ""
+
+[brief]
+context = "[Context: one short paragraph setting the scene and the single moment that counts as ‘now’.]"
+
+[[brief.who]]
+name = "[Actor group 1]:"
+description = "[One plain sentence describing their role.]"
+
+[[brief.who]]
+name = "[Actor group 2]:"
+description = "[One plain sentence describing their role.]"
+
+[[brief.who]]
+name = "[Actor group 3]:"
+description = "[One plain sentence describing their role.]"
+
+[worlds.1]
+axis1 = "[Axis 1, pole A]"
+axis2 = "[Axis 2, pole A]"
+place = "[Setting]"
+now = "[The situation right now in World 1: one bold paragraph naming what is happening at this corner of the 2×2.]"
+question = "[Your table’s single focal question for World 1?]"
+listen_for = "[One or two cues for the table facilitator in World 1.]"
+card6_matrix_summary = ""
+
+[worlds.2]
+axis1 = "[Axis 1, pole A]"
+axis2 = "[Axis 2, pole B]"
+place = "[Setting]"
+now = "[The situation right now in World 2: one bold paragraph naming what is happening at this corner of the 2×2.]"
+question = "[Your table’s single focal question for World 2?]"
+listen_for = "[One or two cues for the table facilitator in World 2.]"
+card6_matrix_summary = ""
+
+[worlds.3]
+axis1 = "[Axis 1, pole B]"
+axis2 = "[Axis 2, pole A]"
+place = "[Setting]"
+now = "[The situation right now in World 3: one bold paragraph naming what is happening at this corner of the 2×2.]"
+question = "[Your table’s single focal question for World 3?]"
+listen_for = "[One or two cues for the table facilitator in World 3.]"
+card6_matrix_summary = ""
+
+[worlds.4]
+axis1 = "[Axis 1, pole B]"
+axis2 = "[Axis 2, pole B]"
+place = "[Setting]"
+now = "[The situation right now in World 4: one bold paragraph naming what is happening at this corner of the 2×2.]"
+question = "[Your table’s single focal question for World 4?]"
+listen_for = "[One or two cues for the table facilitator in World 4.]"
+card6_matrix_summary = ""
+
+[cards]
+notes_shared_heading = "Shared cards:"
+notes_changed_lines = [
+    "**Card 6:** [how card 6 differs between worlds, if it does].",
+    "**Card 8:** [how card 8 differs between worlds].",
+    "**Cards 9 and 10:** [how cards 9 and 10 differ between worlds].",
+]
+notes_watch_bullets = [
+    "[Key pattern for facilitators to watch for across the four decks.]",
+]
+
+[[cards.shared]]
+number = 1
+label = "[LABEL 1]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 2
+label = "[LABEL 2]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 3
+label = "[LABEL 3]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 4
+label = "[LABEL 4]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 5
+label = "[LABEL 5]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 6
+label = "[LABEL 6]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 7
+label = "[LABEL 7]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 8
+label = "[LABEL 8]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 9
+label = "[LABEL 9]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[[cards.shared]]
+number = 10
+label = "[LABEL 10]"
+text = "[When] [who or what, from where] [active verb] [concrete observable thing]."
+when = "[When]"
+who = "[who or what, from where]"
+what = "[active verb]"
+context_slot = "[concrete observable thing]"
+
+[prompt3]
+heading = "[Prompt 3 heading]"
+gloss = "[plain-English gloss shown in parentheses]"
+options = [
+    "[Option 1]",
+    "[Option 2]",
+    "[Option 3]",
+]
+
+[questions]
+q1 = "Who is left out of this decision who should be there, and what do they know?"
+room_check_prompt = "[0:42–0:43 question asked once to the room?]"
+room_check_label = "[The people most affected are]"
+closing_questions_title = "Three closing questions."
+closing_questions = "[Question 1?] [Question 2?] [Question 3?]"
+close_check_label = "[Final check?]"
+close_check_text = "[One-sentence check at 0:59–1:00.]"
+overrun_cut1 = "Read the three closing questions from the matrix (no talk)"
+overrun_cut2 = "Skip the final check (keep the carry-forward and say-back)"
+back_to_reality_line = "**Back to today:** ask which row looks closest to where things stand now."
+
+[reveal]
+band_title = "0:40–0:42 · Back to today"
+slot_label = "Back to today."
+read_aloud_cue = "Read aloud at 0:40."
+lines = [
+    "[First line read aloud at 0:40, bringing the room back to today.]",
+    "[Second line.]",
+]
+qa_heading = "If questions come up · do not read aloud unless asked"
+qa_bullets = [
+    "**[Note.]** [Short facilitator-only guidance.]",
+    "**Return to the matrix.** Say: “Let’s use the matrix; we can discuss the details afterwards.”",
+]
+
+[validation]
+forbidden_in_table_materials = []
+forbidden_everywhere = []

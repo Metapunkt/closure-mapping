@@ -1,0 +1,212 @@
+# ==============================================================================
+# Closure Mapping — Blank Scenario Template
+# Copy this file to scenarios/<your_id>.toml, fill every field, and run:
+#   python3 validate.py scenarios/<your_id>.toml
+#   python3 build.py scenarios/<your_id>.toml --qc
+# ==============================================================================
+
+[meta]
+id = "my_scenario"                          # Folder name under generated/ and qc/
+title = "Closure Mapping: My Topic"         # Full title (appears in footers)
+kicker_title = "CLOSURE MAPPING: MY TOPIC"  # Uppercase title for page banners
+version = "Version 1.0"                     # Footer version label
+short_version = "v1.0"                      # Short label for DOCX metadata
+output = "recommend"                        # "recommend" | "prognose"
+presentation = "direct"                     # "parable_reveal" | "direct"
+# Required only when output = "prognose":
+# horizon = "December 2027"
+# horizon_short = "2027"
+
+[objective]
+# Beat 1 & Beat 2 of the Main Facilitator 0:00–0:04 opening (**bold** supported):
+opening_beat1 = "This session is about **...**: **...** and **...**."
+opening_beat2 = "Each table has one of **four worlds**. There are **no right answers**. Read the Situation Brief aloud first."
+# Opening paragraph on each Participant Sheet:
+participant_opener = "Today: ... No right answers, no theory needed."
+# "What the session is for" paragraph in Facilitator Notes (p. 3):
+notes_what_for = "This session examines ... and ends with ..."
+# Read-Back Prompt 2 cue (p. 2 of Table Pack):
+prompt2_cue = "Hold the completed map up against the session’s objective without steering. Ask what this map is telling the table ..."
+
+[axes]
+# Axis 1 (rows of the 2x2: Worlds 1&2 vs Worlds 3&4)
+axis1_pole1 = "Pole 1A"
+axis1_pole1_gloss = "short plain gloss"
+axis1_pole2 = "Pole 1B"
+axis1_pole2_gloss = "short plain gloss"
+axis1_compare_effect = "what Pole 1A vs Pole 1B changes"
+
+# Axis 2 (columns of the 2x2: Worlds 1&3 vs Worlds 2&4)
+axis2_pole1 = "Pole 2A"
+axis2_pole1_gloss = "short plain gloss"
+axis2_pole2 = "Pole 2B"
+axis2_pole2_gloss = "short plain gloss"
+axis2_compare_effect = "what Pole 2A vs Pole 2B changes"
+
+# Facilitator Notes (p. 3) 2x2 explanation:
+worlds_heading = "Four worlds"
+worlds_intro = "Every table starts from the same context. Two main things change: ..."
+worlds_outro = "The worlds are alternatives. In the whole room, compare ..."
+
+[per_world_card]
+# Optional per-world variable printed on Card 6 and each Shared Matrix row:
+enabled = false
+card_number = 6
+row_kicker = "Card 6:"
+matrix_note = ""
+comparison_note = ""
+
+# Optional: override quadrant descriptions (canonical names A–D are fixed core).
+# [quadrants]
+# D = "Quiet shifts, tendencies, or possibilities already forming within."
+
+[brief]
+# Section 1 · Context (shared across all 4 worlds; keep concise so sheet fits 1 page)
+context = "Set the scene and the single 'now' moment here."
+
+# Section 2 · Who is involved (3–5 concrete actor groups)
+[[brief.who]]
+name = "Actor group 1:"
+description = "One plain sentence describing their role."
+
+[[brief.who]]
+name = "Actor group 2:"
+description = "One plain sentence describing their role."
+
+[[brief.who]]
+name = "Actor group 3:"
+description = "One plain sentence describing their role."
+
+# Section 3 & 4 per world (Worlds 1–4)
+[worlds.1]
+axis1 = "Pole 1A"
+axis2 = "Pole 2A"
+place = "Short setting label"
+now = "The situation right now in World 1."
+question = "Your table’s single focal question for World 1?"
+listen_for = "One or two cues for the table facilitator."
+card6_matrix_summary = ""   # Required only if per_world_card.enabled = true
+
+[worlds.2]
+axis1 = "Pole 1A"
+axis2 = "Pole 2B"
+place = "Short setting label"
+now = "The situation right now in World 2."
+question = "Your table’s single focal question for World 2?"
+listen_for = "One or two cues for the table facilitator."
+card6_matrix_summary = ""
+
+[worlds.3]
+axis1 = "Pole 1B"
+axis2 = "Pole 2A"
+place = "Short setting label"
+now = "The situation right now in World 3."
+question = "Your table’s single focal question for World 3?"
+listen_for = "One or two cues for the table facilitator."
+card6_matrix_summary = ""
+
+[worlds.4]
+axis1 = "Pole 1B"
+axis2 = "Pole 2B"
+place = "Short setting label"
+now = "The situation right now in World 4."
+question = "Your table’s single focal question for World 4?"
+listen_for = "One or two cues for the table facilitator."
+card6_matrix_summary = ""
+
+# ==============================================================================
+# Cards: every world (1..4) must end up with exactly cards 1..10.
+# Every card must include all 4 ADR-006 formula fields: when, who, what, context_slot.
+# Set is_scenario = true on imagined cards when presentation = "direct".
+# ==============================================================================
+[cards]
+notes_shared_heading = "Six cards:"
+notes_changed_lines = [
+    "**Card 6:** ...",
+    "**Card 8:** ...",
+    "**Cards 9 and 10:** ...",
+]
+notes_watch_bullets = [
+    "Key pattern for facilitators to watch for across the four decks.",
+]
+
+[[cards.shared]]
+number = 1
+label = "SHORT LABEL"       # 1–2 words (max 3), <= 22 chars
+text = "Concrete, dated, observable fact with no hidden 'why'."
+when = "Time anchor"
+who = "Actor"
+what = "Observable action"
+context_slot = "Situational context"
+is_scenario = false
+
+# Add remaining shared cards (e.g. 2, 3, 4, 5, 7) and per-world cards:
+# [[cards.per_world.1]] ... [[cards.per_world.4]]
+
+[prompt3]
+# Read-Back Prompt 3 + 3rd Shared Matrix column + Q2 checkboxes.
+# Provide exactly 3 substantive options; "Started before, but the decision didn’t change" and "We don’t agree" are added automatically.
+heading = "Prompt 3 heading"
+gloss = "plain-English gloss shown in parentheses"
+options = [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+]
+
+[questions]
+q1 = "Who is left out of this decision who should be there, and what do they know?"
+room_check_prompt = "0:42–0:43 question asked once to the room?"
+room_check_label = "The people most affected are"
+closing_questions_title = "Three closing questions."
+closing_questions = "Question 1? Question 2? Question 3?"
+close_check_label = "Final check?"
+close_check_text = "One-sentence check at 0:59–1:00."
+overrun_cut1 = "Read the three closing questions from the matrix (no talk)"
+overrun_cut2 = "Skip the final check (keep the carry-forward and say-back)"
+back_to_reality_line = "**Back to today:** ask which row looks closest to where things stand now."
+
+[reveal]
+# Page 5 of Main Facilitator document (0:40–0:42):
+# - In parable_reveal mode: the Historical Reveal (kept secret until 0:40; secrecy_cue required).
+# - In direct mode: the Back-to-today script (no secrecy_cue needed).
+band_title = "0:40–0:42 · Back to today"
+slot_label = "Back to today."
+read_aloud_cue = "Read aloud at 0:40."
+# secrecy_cue = "Do not share before this moment."   # Required for parable_reveal
+lines = [
+    "First numbered line read aloud at 0:40.",
+    "Second numbered line.",
+]
+qa_heading = "If questions come up · do not read aloud unless asked"
+qa_bullets = [
+    "**Note.** Short facilitator-only guidance.",
+    "**Return to the matrix.** Say: “Let’s use the matrix; we can discuss the details afterwards.”",
+]
+
+# Optional extra rescue prompts for Table Facilitator Run Sheet (p. 1):
+# [rescue]
+# extra_prompts = [
+#     { label = "Facts disputed:", prompt = "“Note the disagreement on the card. For now, work from the brief.”" },
+# ]
+
+# Optional layout toggle for longer Situation Briefs:
+# [layout]
+# story_compact = true
+
+[validation]
+# Terms forbidden in table/participant materials (allowed on Page 5 reveal in parable_reveal):
+forbidden_in_table_materials = []
+# Terms forbidden across all generated files (e.g. leftover words from another scenario):
+forbidden_everywhere = []
+
+# Optional design overrides (defaults from core/design.py, ADR-017):
+# [design]
+# card_width_mm = 42.0       # must fit smallest locked mat slot (42.8 x 32.4 mm)
+# card_height_mm = 30.0
+# matrix_sizes = ["A1", "A3"] # A1 default room-scale poster + A3 backup
+# [design.world_colours]
+# 1 = "#1F4E79"              # WCAG AA (>= 4.5:1 vs white and tint) enforced by validator
+# 2 = "#1E6B5A"
+# 3 = "#8A5A00"
+# 4 = "#6B3FA0"
